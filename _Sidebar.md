@@ -1,5 +1,5 @@
-**[Home](Home.md)**
+**[Home](Readme)**
 
-- [Getting Started](Getting-Started.md)
-- [Development](Development.md)
-- [Architecture](Architecture.md)
+*   [Getting Started](Getting-Started)
+*   [Development](Development)
+*   [Architecture](Architecture)

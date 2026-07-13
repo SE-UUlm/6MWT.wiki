@@ -6,6 +6,6 @@ This wiki is our primary project documentation.
 
 ## Pages
 
-- [Getting Started](Getting-Started.md)
-- [Development](Development.md)
-- [Architecture](Architecture.md)
+*   [Getting Started](Getting-Started)
+*   [Development](Development)
+*   [Architecture](Architecture)

@@ -1,43 +1,39 @@
 # Architecture of the 6MWT App
 
 ## Layers
-![Layer dependencies](assets/architecture-layers.svg) 
 
+![Layer dependencies](assets/architecture-layers.svg)
 
-* Presentation Layer: Flutter GUI. 
-  * Allowed to interact with Data Layer directly
-  * Riverpod-Provider go here
-* Domain Layer: pure dart (no flutter) application logic
-  * Flutter Plugin Datatypes are allowed like Position from geolocator
-* Data Layer: Persistence
-  * SQLite Storage
-* Sensors: Sensor sources with interfaces
-  * GPS, steps, health
+*   Presentation Layer: Flutter GUI.
+    *   Allowed to interact with Data Layer directly
+    *   Riverpod-Provider go here
+*   Domain Layer: pure dart (no flutter) application logic
+    *   Flutter Plugin Datatypes are allowed like Position from geolocator
+*   Data Layer: Persistence
+    *   SQLite Storage
+*   Sensors: Sensor sources with interfaces
+    *   GPS, steps, health
 
 ## Directory Structure
 
 Should be state (some directories are not created yet):
 
-```
-lib/
-├── core/                   # Shared code between features
-│   ├── sensors/            # SensorSource interface + implementations
-│   ├── domain/             # pure Dart logic, no Flutter imports
-│   ├── data/               # persistence
-│   └── presentation/       # Shared Flutter Widgets
-├── features/               # Feature specific code. Code in a feature directory is not allowed to reference code in a different feature directory
-│   ├── debug/              # gps debug screen
-│   ├── walk/               # walk test (screen, logic etc.)
-│   ├── results/            # result + fitness rating
-│   ├── home/               # Home screen
-│   └── profile/            # personal data
-├── app/                    # Global app config, router etc.
-└── main.dart
-```
+    lib/
+    ├── core/                   # Shared code between features
+    │   ├── sensors/            # SensorSource interface + implementations
+    │   ├── domain/             # pure Dart logic, no Flutter imports
+    │   ├── data/               # persistence
+    │   └── presentation/       # Shared Flutter Widgets
+    ├── features/               # Feature specific code. Code in a feature directory is not allowed to reference code in a different feature directory
+    │   ├── debug/              # gps debug screen
+    │   ├── walk/               # walk test (screen, logic etc.)
+    │   ├── results/            # result + fitness rating
+    │   ├── home/               # Home screen
+    │   └── profile/            # personal data
+    ├── app/                    # Global app config, router etc.
+    └── main.dart
 
 If necessary, feature directories can be further subdivided into sensors, domain, data, presentation
-
-
 
 ## Potential Sensor pipeline (central abstraction)
 
@@ -63,20 +59,18 @@ Which sources are active is configured per test mode. This makes the watch-only 
 
 New distance algorithms can be developed and compared offline against the recorded raw data.
 
-
 ## Technologies
 
 | Component | Choice | Rationale |
 |---|---|---|
 | State management / DI | **Riverpod** | Connects the UI to the engine without the engine knowing Flutter; easy to test. |
-| Navigation | **go_router** | Declarative routes for the many screens. |
+| Navigation | **go\_router** | Declarative routes for the many screens. |
 
 ### Potential future technologies
-
 
 | Component | Choice | Rationale |
 |---|---|---|
 | Database | **drift** (SQLite) | Type-safe queries; suited for the large sample table; export is trivial. `shared_preferences` only for settings. |
-| Background | **flutter_foreground_task** (Android), background location mode (iOS) | Requires a UI-free engine. |
+| Background | **flutter\_foreground\_task** (Android), background location mode (iOS) | Requires a UI-free engine. |
 | Health data | **health** package | One API for HealthKit and Health Connect; fits behind `SensorSource`. |
 | Steps / acceleration | `pedometer` / `sensors_plus` | Each its own `SensorSource`. |
