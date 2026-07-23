@@ -9,4 +9,3 @@ This wiki is our primary project documentation.
 *   [Getting Started](Getting-Started)
 *   [Development](Development)
 *   [Architecture](Architecture)
-*   [Requirements](Requirements)
