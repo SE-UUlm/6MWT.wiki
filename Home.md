@@ -1,3 +1,5 @@
+*This document was generated on 2026-07-29, 16:39:48 UTC. Please do not edit this page directly.*
+
 # 6MWT 2026 Wiki
 
 The goal of our Software Engineering Project is to develop a flutter app to explore options for measuring the distance traveled in 6 minutes, e.g. GPS, smartwach sensors.

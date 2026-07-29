@@ -1,3 +1,5 @@
+*This document was generated on 2026-07-29, 16:39:48 UTC. Please do not edit this page directly.*
+
 # Requirements
 
 This page documents the functional and non-functional requirements of the 6MWT application.
