@@ -1,4 +1,4 @@
-*This document was generated on 2026-10-04, 20:46:04 UTC. Please do not edit this page directly.*
+*This document was generated on 2026-10-16, 11:15:01 UTC. Please do not edit this page directly.*
 
 # Development
 
@@ -22,6 +22,8 @@ Steps:
 *   Format all code: `dart format .`
 *   Run linter/code analyzer: `dart analyze`
 *   Run tests: `flutter test`
+
+For database schema changes, follow [Database Migrations](Database-Migrations).
 
 ## Commit Messages
 
