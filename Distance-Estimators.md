@@ -1,4 +1,4 @@
-*This document was generated on 2026-10-18, 16:56:18 UTC. Please do not edit this page directly.*
+*This document was generated on 2026-10-19, 17:36:33 UTC. Please do not edit this page directly.*
 
 # Distance Estimators
 
@@ -438,7 +438,7 @@ not ground truth; three manual references are insufficient to establish general
 
 ## Adding your own DistanceEstimator
 
-Extend the app's `DistanceEstimator` (`totalDistance`, `addSample`, `reset`) using the app's `SensorSample` type. See `app/lib/features/walk/domain/experimental_estimators.dart` for the shared implementations. Keep algorithms independent of widgets, replay state and reference data.
+Extend the app's `DistanceEstimator` (`totalDistance`, `addSample`, `reset`) using the app's `SensorSample` type. See `app/lib/features/walk/domain/estimators/experimental_estimators.dart` for the shared implementations. Keep algorithms independent of widgets, replay state and reference data.
 
 Add the instance to the list in `tools/6mwt_data_visualizer/lib/features/estimator_lab/estimators.dart`, for example:
 
