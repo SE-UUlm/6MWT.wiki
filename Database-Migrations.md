@@ -1,4 +1,4 @@
-*This document was generated on 2026-10-19, 17:36:33 UTC. Please do not edit this page directly.*
+*Published automatically on 2026-10-20 16:37 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Database-Migrations.md); direct Wiki edits will be overwritten.*
 
 # Database Migrations
 
