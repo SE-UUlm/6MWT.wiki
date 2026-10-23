@@ -1,4 +1,4 @@
-*Published automatically on 2026-10-20 16:37 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Distance-Estimators.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-10-23 04:32 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Distance-Estimators.md); direct Wiki edits will be overwritten.*
 
 # Distance Estimators
 
@@ -24,6 +24,19 @@ The app and Visualizer share implementations in `app/lib/features/walk/domain/es
 Only primary distance drives assessment and persistence. Comparison diagnostics appear in the detailed walk and current result, including release builds, but do not persist in history or JSON. No comparison is automatically promoted to primary.
 
 ## Configuration and assumptions
+
+### Initial step length from profile data
+
+`GpsStepDistanceEstimator` estimates the initial step length as
+`heightCm / 100 * factor`. The factor is 0.415 for `male`, 0.413 for `female`,
+and 0.414 for other or unspecified gender. Missing or invalid height uses
+0.70 m. Age and weight are not used.
+
+Once enough good GPS and step data are available, the learned step length
+replaces this estimate and corrects earlier step-based distance.
+The app uses the selected profile; Visualizer replay uses the recording's profile.
+
+### Algorithm parameters
 
 Configure Lab instances in `tools/6mwt_data_visualizer/lib/features/estimator_lab/estimators.dart`, then hot restart. The GUI displays the configured variants; it does not edit parameters. GPS/step variants compare 5, 10 and 15-second maximum GPS intervals, all with a 5-second fallback delay. Consult constructor/config defaults in the shared implementation when changing a parameter.
 
