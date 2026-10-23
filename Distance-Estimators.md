@@ -1,4 +1,4 @@
-*Published automatically on 2026-10-23 04:32 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Distance-Estimators.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-10-23 12:39 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Distance-Estimators.md); direct Wiki edits will be overwritten.*
 
 # Distance Estimators
 
@@ -29,7 +29,7 @@ Only primary distance drives assessment and persistence. Comparison diagnostics 
 
 `GpsStepDistanceEstimator` estimates the initial step length as
 `heightCm / 100 * factor`. The factor is 0.415 for `male`, 0.413 for `female`,
-and 0.414 for other or unspecified gender. Missing or invalid height uses
+and 0.414 for other or unspecified gender. Missing or invalid height (e.g. in older exports) uses
 0.70 m. Age and weight are not used.
 
 Once enough good GPS and step data are available, the learned step length
