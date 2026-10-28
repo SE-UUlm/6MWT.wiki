@@ -1,4 +1,4 @@
-*Published automatically on 2026-10-23 14:17 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Architecture.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-10-28 16:41 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Architecture.md); direct Wiki edits will be overwritten.*
 
 # Architecture
 
