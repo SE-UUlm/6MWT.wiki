@@ -1,4 +1,4 @@
-*Published automatically on 2026-10-28 16:41 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/ProjectRoadmap.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-11-04 13:29 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/ProjectRoadmap.md); direct Wiki edits will be overwritten.*
 
 > **Historical project planning.** This page preserves the original requirements and roadmap; it is not a statement of current functionality. See [Project Archive](Project-Archive) and [Home](Home).
 

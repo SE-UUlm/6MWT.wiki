@@ -1,4 +1,4 @@
-*Published automatically on 2026-10-28 16:41 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Outlook.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-11-04 13:29 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Outlook.md); direct Wiki edits will be overwritten.*
 
 # Outlook
 
@@ -19,6 +19,12 @@ Investigate whether motion models for straight walking and gentle curves reduce 
 The existing GPS Kalman estimator smooths positions with a motion model and gates movement; Kalman GPS + steps instead estimates step length. Neither establishes that all route geometry is recovered. Preserve real curves and shuttle turning points: smoothing that cuts corners can reduce error on one recording while hiding real movement on another.
 
 Evaluate separately measured routes with straight segments, gentle curves, sharp turns, stops, slow walking and poor reception. Report distance error and turning-point behavior, not only smoother-looking maps. Keep device references and manually drawn routes separate because neither is exact ground truth.
+
+## Stride calibration with lagging GPS (OnePlus)
+
+Most remaining error on the 1 Hz recordings comes from the OnePlus. Its positions lag the Nothing's by 6–11 s in a sawtooth with partial catch-up jumps. Because the speed gate rejects those jumps, calibration only sees phases of growing lag and learns a stride about 25 % too short, although both counters register the same steps. This is currently offset by chance: the missed steps at the start make the first calibration window too long.
+
+Fixing only one of the two errors (excluding the first interval, longer or thinned-out calibration windows, faster bridges, Doppler speed) helped the synthetic scenarios but worsened the real recordings (Fused 4.92 % → 5.4–6.3 % MAPE). A solution probably needs calibration that detects the lag and includes the catch-up phases. Validate it on further OnePlus recordings with device references; the two underpass recordings have only manual references and swing by up to 15 percentage points.
 
 ## Experiment: distanceFilter 0
 
