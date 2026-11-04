@@ -1,4 +1,4 @@
-*Published automatically on 2026-11-04 13:29 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Database-Migrations.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-11-04 13:30 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Database-Migrations.md); direct Wiki edits will be overwritten.*
 
 # Database Migrations
 
