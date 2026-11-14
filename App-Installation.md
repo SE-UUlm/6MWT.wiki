@@ -1,4 +1,4 @@
-*Published automatically on 2026-11-04 13:30 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/App-Installation.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-11-14 16:22 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/App-Installation.md); direct Wiki edits will be overwritten.*
 
 # App Installation
 
@@ -48,7 +48,7 @@ With a free Apple account the signature normally lasts seven days; re-sign befor
 During the 6-minute walk test:
 
 *   The phone may be locked and should preferably be carried in a pocket for reliable step detection.
-*   An acoustic signal and vibration notify you when the six minutes are up.
+*   Vibration and a sound signal the end of the test (vibration only in silent mode). Allow notifications when asked; without them, Android only vibrates and iOS gives no signal.
 
 ## Updates and problems
 
