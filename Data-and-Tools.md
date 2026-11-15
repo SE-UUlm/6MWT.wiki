@@ -1,4 +1,4 @@
-*Published automatically on 2026-11-14 16:22 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Data-and-Tools.md); direct Wiki edits will be overwritten.*
+*Published automatically on 2026-11-15 20:08 UTC. [Edit the repository source](https://github.com/SE-UUlm/6MWT/edit/main/wiki/Data-and-Tools.md); direct Wiki edits will be overwritten.*
 
 # Data and Tools
 
